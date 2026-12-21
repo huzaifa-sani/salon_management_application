@@ -1,28 +1,15 @@
-// dart format width=80
-// GENERATED CODE - DO NOT MODIFY BY HAND
-
-// **************************************************************************
-// AutoRouterGenerator
-// **************************************************************************
-
-// ignore_for_file: type=lint
-// coverage:ignore-file
-
-// ignore_for_file: no_leading_underscores_for_library_prefixes
-
 import 'package:auto_route/auto_route.dart' as _i7;
 import 'package:cubit_template/features/auth/screens/login_screen.dart' as _i3;
 import 'package:cubit_template/features/auth/screens/reset_password_screen.dart'
     as _i4;
 import 'package:cubit_template/features/auth/screens/signup_screen.dart' as _i5;
-import 'package:cubit_template/features/home/home_screen.dart' as _i1;
-import 'package:cubit_template/features/info/cubit/info_state.dart' as _i9;
-import 'package:cubit_template/features/info/screens/info_screen.dart' as _i2;
+import 'package:cubit_template/features/home/screens/home_screen.dart' as _i1;
 import 'package:cubit_template/features/splash/screens/splash_screen.dart'
     as _i6;
+import 'package:cubit_template/features/info/cubit/info_state.dart' as _i9;
+import 'package:cubit_template/features/info/screens/info_screen.dart' as _i2;
 import 'package:material_ui/material_ui.dart' as _i8;
 
-/// generated route for
 /// [_i1.HomeScreen]
 class HomeRoute extends _i7.PageRouteInfo<void> {
   const HomeRoute({List<_i7.PageRouteInfo>? children})
@@ -133,8 +120,8 @@ class SignUpRoute extends _i7.PageRouteInfo<void> {
   );
 }
 
-/// generated route for
 /// [_i6.SplashScreen]
+///
 class SplashRoute extends _i7.PageRouteInfo<void> {
   const SplashRoute({List<_i7.PageRouteInfo>? children})
     : super(SplashRoute.name, initialChildren: children);

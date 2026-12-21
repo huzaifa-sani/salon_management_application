@@ -11,10 +11,12 @@ import 'package:material_ui/material_ui.dart';
 
 @RoutePage()
 class LoginScreen extends StatelessWidget {
+
   const LoginScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
+
     final colors = context.colors;
 
     return AppScreenLayout(
@@ -45,7 +47,6 @@ class LoginScreen extends StatelessWidget {
                 ),
                 30.height,
 
-                // Content Card
                 Container(
                   padding: EdgeInsets.all(20.w),
                   decoration: BoxDecoration(

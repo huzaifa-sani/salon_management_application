@@ -5,7 +5,7 @@ import 'package:cubit_template/config/core_kit/core_kit_config.dart';
 import 'package:cubit_template/config/route/app_router.dart';
 import 'package:cubit_template/config/route/app_router.gr.dart';
 import 'package:cubit_template/features/auth/entity/signup_entity.dart';
-import 'package:cubit_template/features/auth/widgets/app_screen_layout.dart'; 
+import 'package:cubit_template/features/auth/widgets/app_screen_layout.dart';
 import 'package:cubit_template/features/info/cubit/info_state.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -207,9 +207,6 @@ class SignUpScreen extends StatelessWidget {
                                         entity.dateOfBirth?.toIso8601String() ??
                                         '',
                                   },
-                                  //assume backend is not send access token and refresh token on signup, send it after login api call
-                                  // this will call login api after signup api call
-                                  // and store access token and refresh token
                                   loginCallback: LoginCallback(
                                     account: entity.email ?? '',
                                     password: entity.password ?? '',
