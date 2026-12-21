@@ -3,7 +3,7 @@ import 'package:cubit_template/features/auth/screens/login_screen.dart' as _i3;
 import 'package:cubit_template/features/auth/screens/reset_password_screen.dart'
     as _i4;
 import 'package:cubit_template/features/auth/screens/signup_screen.dart' as _i5;
-import 'package:cubit_template/features/home/screens/home_screen.dart' as _i1;
+import 'package:cubit_template/features/customer/home/screens/home_screen.dart' as _i1;
 import 'package:cubit_template/features/splash/screens/splash_screen.dart'
     as _i6;
 import 'package:cubit_template/features/info/cubit/info_state.dart' as _i9;
