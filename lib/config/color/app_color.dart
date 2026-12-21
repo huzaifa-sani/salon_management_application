@@ -1,10 +1,5 @@
 // ignore_for_file: overridden_fields, non_constant_identifier_names, library_private_types_in_public_api, unused_field, constant_identifier_names
 
-/*
- * @Author: Km Muzahid
- * @Date: 2026-01-07 14:20:59
- * @Email: km.muzahid@gmail.com
- */
 import 'package:material_ui/material_ui.dart';
 
 extension AppColorsX on BuildContext {
@@ -71,68 +66,67 @@ class ThemeColor extends ThemeExtension<ThemeColor> {
 
   // ── Dark ──────────────────────────────────────────────────────────────────
   static const ThemeColor dark = ThemeColor(
-    background: Color.fromARGB(255, 10, 39, 26), 
-    // background: Color(0xFF0C2E1E), 
-    bACKGROUND_card: Color(0xFFFEFBE8),
-    bACKGROUND_clickableBorder: Color(0xFF789086),
-    bACKGROUND_darkCard: Color(0xFF052217),
-    bACKGROUND_darkCardBoarder: Color(0xFF1A3129),
-    bACKGROUND_darkPage: Color(0xFF061512),
-    bACKGROUND_page: Color.fromARGB(255, 55, 92, 74),
-    border_divider: Color(0xFFE5E7EB),
-    iconBorder: Color(0xFF0C2E1E),
-    lightYellow: Color(0xFFFFF4CC),
-    pRIMARY_brandClr: Color(0xFF184F3A),
-    pRIMARY_priLight: Color(0xFF2F6F57),
-    pRIMARY_priMedium: Color(0xFF184F3A),
-    pRIMARY_priSoft: Color(0xFF6FAE97),
-    ratingPremiumTags_goldAccent: Color(0xFFC8A951),
-    sTATUS_error: Color(0xFFD14343),
-    sTATUS_info: Color(0xFF2F80ED),
-    sTATUS_success: Color(0xFF2E7D32),
-    sTATUS_warning: Color(0xFFF4B400),
-    socialLinksShareBTN_skyBlue: Color(0xFF3A7CA5),
-    successVerifiedPositivestats_freshGrass: Color(0xFF4CAF50),
-    tEXT_dark: Color(0xFF1F2933),
-    tEXT_sub: Color(0xFF6B7280),
-    tEXT_subDark: Color(0xFFB2CBC1),
+    background: Color(0xFF0F172A),
+    bACKGROUND_card: Color(0xFF1E293B),
+    bACKGROUND_clickableBorder: Color(0xFF334155),
+    bACKGROUND_darkCard: Color(0xFF1E293B),
+    bACKGROUND_darkCardBoarder: Color(0xFF334155),
+    bACKGROUND_darkPage: Color(0xFF0F172A),
+    bACKGROUND_page: Color(0xFF0F172A),
+    border_divider: Color(0xFF334155),
+    iconBorder: Color(0xFF475569),
+    lightYellow: Color(0xFFFEF3C7),
+    pRIMARY_brandClr: Color(0xFF0F766E),
+    pRIMARY_priLight: Color(0xFF134E4A),
+    pRIMARY_priMedium: Color(0xFF0D9488),
+    pRIMARY_priSoft: Color(0xFF14B8A6),
+    ratingPremiumTags_goldAccent: Color(0xFFF59E0B),
+    sTATUS_error: Color(0xFFEF4444),
+    sTATUS_info: Color(0xFF3B82F6),
+    sTATUS_success: Color(0xFF10B981),
+    sTATUS_warning: Color(0xFFF59E0B),
+    socialLinksShareBTN_skyBlue: Color(0xFF0EA5E9),
+    successVerifiedPositivestats_freshGrass: Color(0xFF10B981),
+    tEXT_dark: Color(0xFFF8FAFC),
+    tEXT_sub: Color(0xFF94A3B8),
+    tEXT_subDark: Color(0xFFCBD5E1),
     tEXT_white: Color(0xFFFFFFFF),
-    navActiveColor: Color(0xFFFFFFFF),
+    navActiveColor: Color(0xFF14B8A6),
   );
 
   // ── Light ─────────────────────────────────────────────────────────────────
   static const ThemeColor light = ThemeColor(
     background: Color(0xFFFFFFFF),
     bACKGROUND_card: Color(0xFFFFFFFF),
-    bACKGROUND_clickableBorder: Color.fromARGB(255, 196, 205, 216),
-    bACKGROUND_darkCard: Color(0xFFF8FAF9),
+    bACKGROUND_clickableBorder: Color(0xFFE2E8F0),
+    bACKGROUND_darkCard: Color(0xFFF8FAFC),
     bACKGROUND_darkCardBoarder: Color(0xFFE2E8F0),
-    bACKGROUND_darkPage: Color(0xFFE5E7EB), // grey.shade200
+    bACKGROUND_darkPage: Color(0xFFF1F5F9),
     bACKGROUND_page: Color(0xFFFFFFFF),
     border_divider: Color(0xFFE5E7EB),
-    iconBorder: Color(0xFF4B5563),
-    lightYellow: Color.fromARGB(255, 255, 208, 0),
-    pRIMARY_brandClr: Color(0xFF184F3A),
-    pRIMARY_priLight: Color(0xFFF9FAFB), // grey.shade50
-    pRIMARY_priMedium: Color(0xFFD1D5DB), // grey.shade300
-    pRIMARY_priSoft: Color(0xFF6FAE97),
-    ratingPremiumTags_goldAccent: Color(0xFFC8A951),
-    sTATUS_error: Color(0xFFE05A5A),
-    sTATUS_info: Color(0xFF2F80ED),
-    sTATUS_success: Color(0xFF2E7D32),
-    sTATUS_warning: Color(0xFFF6B93B),
-    socialLinksShareBTN_skyBlue: Color(0xFF3A7CA5),
-    successVerifiedPositivestats_freshGrass: Color(0xFF4CAF50),
-    tEXT_dark: Color(0xFF1F2937),
-    tEXT_sub: Color(0xFF4B5563),
-    tEXT_subDark: Color(0xFF6B7280),
-    tEXT_white: Color(0xFF1F2937),
-    navActiveColor: Color(0xFF184F3A),
+    iconBorder: Color(0xFF64748B),
+    lightYellow: Color(0xFFFEF3C7),
+    pRIMARY_brandClr: Color(0xFF0F766E),
+    pRIMARY_priLight: Color(0xFFF0FDF4),
+    pRIMARY_priMedium: Color(0xFF14B8A6),
+    pRIMARY_priSoft: Color(0xFF0F766E),
+    ratingPremiumTags_goldAccent: Color(0xFFF59E0B),
+    sTATUS_error: Color(0xFFEF4444),
+    sTATUS_info: Color(0xFF3B82F6),
+    sTATUS_success: Color(0xFF10B981),
+    sTATUS_warning: Color(0xFFF59E0B),
+    socialLinksShareBTN_skyBlue: Color(0xFF0EA5E9),
+    successVerifiedPositivestats_freshGrass: Color(0xFF10B981),
+    tEXT_dark: Color(0xFF1E293B),
+    tEXT_sub: Color(0xFF64748B),
+    tEXT_subDark: Color(0xFF94A3B8),
+    tEXT_white: Color(0xFFFFFFFF),
+    navActiveColor: Color(0xFF0F766E),
   );
 
   @override
   ThemeColor copyWith({
-    Color? background_theme,
+    Color? background,
     Color? bACKGROUND_card,
     Color? bACKGROUND_clickableBorder,
     Color? bACKGROUND_darkCard,
@@ -160,7 +154,7 @@ class ThemeColor extends ThemeExtension<ThemeColor> {
     Color? navActiveColor,
   }) {
     return ThemeColor(
-      background: background_theme ?? background,
+      background: background ?? this.background,
       bACKGROUND_card: bACKGROUND_card ?? this.bACKGROUND_card,
       bACKGROUND_clickableBorder: bACKGROUND_clickableBorder ?? this.bACKGROUND_clickableBorder,
       bACKGROUND_darkCard: bACKGROUND_darkCard ?? this.bACKGROUND_darkCard,
@@ -244,4 +238,3 @@ class ThemeColor extends ThemeExtension<ThemeColor> {
     );
   }
 }
- 
